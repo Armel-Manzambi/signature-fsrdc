@@ -1,0 +1,19 @@
+{
+  "name": "fsrdc-signature",
+  "version": "1.0.0",
+  "description": "Générateur de signature email officielle FSRDC",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "author": "Armel Manzambi <armel.manzambi@fondsocial.cd>",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<votre-compte>/fsrdc-signature"
+  }
+}
